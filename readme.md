@@ -68,6 +68,7 @@ Und versteht, warum echte Erkenntnis selten auf sicheren Wegen entsteht.
 - Seiten: 370
 - ISBN-10: 3950602348
 - ISBN-13: 9783950602340
+- Goodreads: [244573095](https://www.goodreads.com/book/show/244573095)
 
 <!-- </description> -->
 
