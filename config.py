@@ -1,6 +1,8 @@
 # TODO set config values
 
-num_pages = 0
+# NOTE the 18 intro pages were moved to the back
+# to preserve the page numbers of the main part
+num_pages = 18 + 354 # intro + main
 
 # the cover pages are appended after the content pages
 # to preserve the page numbers of content pages
@@ -31,18 +33,18 @@ max_scan_width_mm = 215.88
 max_scan_height_mm = 355.567
 
 # physical page size (before unbinding)
-page_width_mm = 0
-page_height_mm = 0
-pages_block_depth_mm = 0
+page_width_mm = 152
+page_height_mm = 229
+pages_block_depth_mm = 20.9
 
 # physical book size
-book_width_mm = page_width_mm + 0.5 # add 0.5 mm for the softcover glue binding
+book_width_mm = 154
 book_height_mm = page_height_mm
-book_depth_mm = pages_block_depth_mm + 0.6 # add 0.6 mm for the softcover front and back
+book_depth_mm = 21.5
 
 # physical page width after unbinding
 # unbinding removes a small strip (about 5 mm width) from the inside edge
-unbinded_page_width_mm = page_width_mm - 5 # 5 mm width was removed
+unbinded_page_width_mm = 149
 
 # TODO use 4 unbinded widths:
 # 1. top width of the first page
@@ -78,7 +80,7 @@ text_block_height_mm = 0
 # scan_top_edge = "inside"
 # scan_top_edge = "top"
 # scan_top_edge = "bottom"
-scan_top_edge = "inside"
+scan_top_edge = "top"
 
 # Less clearance than this makes the outside edge unreliable for detection.
 outside_edge_detection_min_margin_mm = 2.0
@@ -290,32 +292,63 @@ tessdata_base_url = "https://github.com/tesseract-ocr/tessdata_best/raw/main"
 # see also
 # https://isbndb.com/blog/book-metadata/
 
-# title = ""
-# subtitle = ""
-# author = ""
+title = "Ich habe überlebt"
+subtitle = "Auf Wahrheitssuche in den gefährlichsten Gebieten der Welt: Somalia, Donbass, Syrien, Neuschwabenland, FARC & vergessen Republiken"
+author = "Kolja Spöri"
 # introducer = ""
 # contributor = ""
 # translator = ""
 # subject = "" # ?
-# # date = 2025
-# edition = 1
-# # extent = "123 pages"
+date = "2025-11-29"
+edition = 2
+extent = "370 pages"
 # pages = 123
-# publisher = ""
-# store_url = "https://www.amazon.de/dp/0000000000"
-# language = "de"  # German
+publisher = "Star Troopers Publishing"
+store_url = "https://www.amazon.de/dp/3950602348"
+language = "de"  # German
 # language = "en"  # English
-# isbn = 0000000000000 # book number
+isbn = 9783950602340
 # asin = ""
 # doi = ""
 # goodreads = 0 # goodreads.com book ID
-# description = """
-# """
+description = """
+**Auf der Suche nach Wahrheit hinter den Schlagzeilen**
+
+Kolja Spöri hat Orte betreten, die auf keiner touristischen Landkarte existieren –
+und manchmal nicht einmal auf politischen.
+
+Er war unterwegs in Ländern, die offiziell nicht anerkannt sind,
+in Regionen, die als „zu gefährlich“ gelten,
+und in Städten, in denen eine falsche Entscheidung über Leben und Tod entscheidet.
+
+Vom brennenden Horn von Afrika
+über verlassene Geisterstädte im Mittelmeer
+bis zu den versteckten Machtzentren Zentralasiens:
+Dieses Buch führt mitten hinein in die Bruchlinien der Welt.
+
+Mit der Nüchternheit eines Beobachters, der nichts dramatisieren muss,
+weil die Realität längst dramatisch genug ist,
+erzählt Spöri von Begegnungen mit Rebellen, Militärs, Schmugglern, Präsidenten –
+und Menschen, deren Geschichten sonst nie gehört würden.
+
+Seine Reisen zeigen ein Bild der Welt,
+das den vertrauten Schlagzeilen widerspricht:
+komplexer, widersprüchlicher, menschlicher.
+
+„Ich habe überlebt“ ist kein Heldentum, sondern Bestandsaufnahme.
+Ein Blick hinter Fassaden aus Ideologien, Propaganda und geopolitischen Interessen.
+Ein Bericht aus Zonen, in denen Staaten zerfallen,
+Systeme kollidieren und Geschichte fortgeschrieben wird –
+oft unbeachtet vom Rest der Welt.
+
+Wer diese Reisen mitgeht, sieht die Welt nicht mehr wie zuvor.
+Und versteht, warum echte Erkenntnis selten auf sicheren Wegen entsteht.
+"""
 
 
 
-github_repo_owner = ""
-github_repo_name = ""
+github_repo_owner = "milahu"
+github_repo_name = "kolja-spoeri-ich-habe-ueberlebt-2025"
 
 # main webhoster: github pages
 canonical_url_base = f"https://{github_repo_owner}.github.io/{github_repo_name}/"
