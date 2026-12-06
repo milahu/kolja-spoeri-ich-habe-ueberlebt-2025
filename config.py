@@ -310,7 +310,7 @@ language = "de"  # German
 isbn = 9783950602340
 # asin = ""
 # doi = ""
-# goodreads = 0 # goodreads.com book ID
+goodreads = 244573095
 description = """
 **Auf der Suche nach Wahrheit hinter den Schlagzeilen**
 
